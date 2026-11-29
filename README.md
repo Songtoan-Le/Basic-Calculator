@@ -30,6 +30,18 @@ Another challenge is handling invalid operation selections. I implemented a whil
 
 ## Program Demonstration
 
+### Division by Zero
+
+This screenshot demonstrates how the calculator handles division by zero by continuously prompting the user to enter another number until a nonzero denominator is entered.
+
+<img width="423" height="272" alt="BC Division" src="https://github.com/user-attachments/assets/f262d116-986c-475d-8087-ddd367238aed" />
+
+### Quadratic Formula
+
+This screenshot demonstrates how the calculator uses three user-provided coefficients to calculate and display the roots of a quadratic equation.
+
+<img width="407" height="227" alt="BC QF" src="https://github.com/user-attachments/assets/fb9885f5-3d74-406f-9111-1a140f6ae036" />
+
 
 
 
